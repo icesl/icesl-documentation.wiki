@@ -48,7 +48,7 @@ bed_size_z_mm = 205
 nozzle_diameter_mm = 0.4
 ```
 
-Some settings are tied to an extruder or a [brush](https://github.com/icesl/icesl-documentation/wiki/Scripting-Language#drawing-and-scale-), e.g.; ```filament_diameter_mm_0``` is the diameter of the filament loaded on extruder 0, ```infill_extruder_1``` specifies the extruder to use when printing geometry emitted on brush 1.
+Some settings are tied to an extruder or a [brush](https://github.com/icesl/icesl-documentation/wiki/Scripting%E2%80%90Language#drawing-and-scale-), e.g.; ```filament_diameter_mm_0``` is the diameter of the filament loaded on extruder 0, ```infill_extruder_1``` specifies the extruder to use when printing geometry emitted on brush 1.
 
 IceSL supports a maximum number of extruders (i.e., ```max_number_extruders```) and a maximum number of brushes (i.e., ```max_number_brushes```).
 
