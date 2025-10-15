@@ -100,7 +100,7 @@ pyicesl.modeler.implicit_distance_field ( glsl_runtime, implicit_bbox )
 pyicesl.modeler.implicit_solid          ( glsl_runtime, implicit_bbox, voxel_size )
 ```
 
-The functions `implicit_distance_field` and `implicit_solid` create an implicit shape using the function ```distance```/```solid``` respectively specified in the _GLSL_ code ```glsl_runtime```. Implicit evaluation boundaries are given in the parameters ```implicit_bbox``` (a tuple of two 3-element lists). In the case of ```implicit_solid```, its evaluation resolution can be specified in ```voxel_size```. See the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting-Language#implicits) for more details on how IceSL creates and evaluates implicits.
+The functions `implicit_distance_field` and `implicit_solid` create an implicit shape using the function ```distance```/```solid``` respectively specified in the _GLSL_ code ```glsl_runtime```. Implicit evaluation boundaries are given in the parameters ```implicit_bbox``` (a tuple of two 3-element lists). In the case of ```implicit_solid```, its evaluation resolution can be specified in ```voxel_size```. See the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting%E2%80%90Language#implicits) for more details on how IceSL creates and evaluates implicits.
 
 Both functions return an object of class ```pyicesl.modeler.Implicit```.
 
@@ -232,7 +232,7 @@ pyicesl.slicer.Brush.emit( shape )
 pyicesl.slicer.Brush.clear()
 ```
 
-A brush as an ID associated with it, see the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting-Language#drawing) to understand the concept of brush. Method ```emit``` takes an object of class ```Shape``` and unions it with previously emitted shapes in the brush itself. Method ```clear``` erases any shapes emitted in the brush.
+A brush as an ID associated with it, see the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting%E2%80%90Language#drawing) to understand the concept of brush. Method ```emit``` takes an object of class ```Shape``` and unions it with previously emitted shapes in the brush itself. Method ```clear``` erases any shapes emitted in the brush.
 
 Example:
 
