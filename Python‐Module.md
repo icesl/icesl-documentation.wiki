@@ -232,7 +232,7 @@ pyicesl.slicer.Brush.emit( shape )
 pyicesl.slicer.Brush.clear()
 ```
 
-A brush as an ID associated with it, see the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting%E2%80%90Language#drawing) to understand the concept of brush. Method ```emit``` takes an object of class ```Shape``` and unions it with previously emitted shapes in the brush itself. Method ```clear``` erases any shapes emitted in the brush.
+A brush has an ID associated with it, see the [documentation](https://github.com/icesl/icesl-documentation/wiki/Scripting%E2%80%90Language#drawing) to understand the concept of brush. Method ```emit``` takes an object of class ```Shape``` and unions it with previously emitted shapes in the brush itself. Method ```clear``` erases any shapes emitted in the brush.
 
 Example:
 
