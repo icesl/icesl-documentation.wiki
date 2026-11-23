@@ -53,7 +53,6 @@ Make sure you're using the latest interface as well as the latest version of Ice
 9. Checkout out submodules:
    1. `cd icesl-interface`
    2. `git submodule update --init --recursive`
-   3. `git submodule foreach git checkout master`
 10. Run _CMake_ on the repo:
    1. Make a new folder for the build (e.g., `build/icesl-interface`)
    2. Either:
